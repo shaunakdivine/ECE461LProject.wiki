@@ -12,11 +12,12 @@ In this project, Group626 will work to implement proof of concept of a HaaS web 
 This project will be completed in three stages, meeting requirements at 9/16, 10/31, and 11/28. Our initial sprint velocity will be 5, with each team member aiming to finish 1 story point across each 1-week sprint. Thus, the entire project will aim to take ~50 story points. 
 
 
-Group Members: Shaunak Divine, Stephen Young, David Gross, Han-Hsuan Lin, Carlos Trevino
-Sprint Velocity: 5
-Collaboration tool used: Github, Discord, GroupMe
-Will do daily standup updates on Discord in order to easily send links, images, etc. while also reacting to others messages
-Methodology: Scrum
+* Group Members: Shaunak Divine, Stephen Young, David Gross, Han-Hsuan Lin, Carlos Trevino
+* Sprint Velocity: 5
+* Collaboration tool used: Github, Discord, GroupMe
+   * Will do daily standup updates on Discord in order to easily send links, images, etc. while also reacting to others messages
+* Methodology: Scrum
+
 
 **Choice of tools and Approach:**
 
