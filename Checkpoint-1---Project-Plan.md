@@ -37,4 +37,9 @@ This project will be completed in three stages, meeting requirements at 9/16, 10
 * Front End Design: Figma
    * Reasoning: Some team members have recent experience and it is straightforward to understand and implement
 
+**High-Level Sketch:**
+
+![Sketch_461](https://user-images.githubusercontent.com/78630654/190529556-4ecb72d5-b3e7-4f6f-987a-16eaa08976fb.jpg)
+
+
 
