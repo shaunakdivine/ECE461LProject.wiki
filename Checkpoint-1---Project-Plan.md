@@ -39,7 +39,14 @@ This project will be completed in three stages, meeting requirements at 9/16, 10
 
 **High-Level Sketch:**
 
+*First Sketch on Paper
+
 ![Sketch_461](https://user-images.githubusercontent.com/78630654/190529556-4ecb72d5-b3e7-4f6f-987a-16eaa08976fb.jpg)
+
+*Example of Figma Layout (Subject to change as we will look more into user layout preferences)
+
+![Figma Example](https://user-images.githubusercontent.com/78630654/190531328-9207f62e-a69b-4cad-838a-045be9d4abab.jpg)
+
 
 
 
